@@ -1,0 +1,9 @@
+# Normalise text to LF in the repo; Windows checkouts get CRLF except where noted.
+* text=auto
+# Mac/Unix scripts must keep LF line endings, or they fail on macOS.
+*.command text eol=lf
+*.sh text eol=lf
+# Binaries
+*.png binary
+*.jpg binary
+*.ico binary

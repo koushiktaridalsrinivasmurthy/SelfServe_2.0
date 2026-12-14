@@ -1,0 +1,21 @@
+# Tour narration (one line per tour stop). Format: start-seconds | text   ("..." = short natural pause)
+# Tour timing: overview 0–7 s, then module N starts at 7 + (N-1) × 8.5 s, back to overview at 134.5 s.
+# Text follows each module's on-screen description (src/data/modules.ts). Simulated demo, no customer data.
+# Keep each line to about 10–12 words so it fits its 8.5 s slot at a relaxed pace.
+0.6   | Welcome to the AmiT Product Experience Zone, ... a connected smart factory.
+7.4   | It starts at the dock, ... with every truck, forklift and AGV tracked live.
+15.9  | ANDON boards show line status and alerts ... to everyone on the floor.
+24.4  | Our MES runs every work order, ... with full traceability to dispatch.
+32.9  | Enterprise IoT connects machines of every brand ... into one platform.
+41.4  | Health monitoring watches load, vibration, temperature and energy.
+49.9  | On assembly, we see output, takt time and bottlenecks, ... cycle by cycle.
+58.4  | Machine Maint Pro plans maintenance, ... with full history for every machine.
+66.9  | Biometric access handles attendance ... and secure operator login.
+75.4  | Smart SPC charts the gauge data, ... and corrects tool offsets automatically.
+83.9  | e-Shop X puts job cards and drawings ... right at the machine.
+92.4  | Real-time OEE shows availability, performance and quality, ... as it happens.
+100.9 | Everything flows to the AMG M-I-O-T cloud and ERP, ... for remote teams.
+109.4 | The IoT Command Center brings it all together ... on one wall.
+117.9 | AI Auto Ballooning prepares inspection sheets ... in minutes, not hours.
+126.4 | And AI cameras check every part, ... catching defects early.
+134.6 | That's AmiT.

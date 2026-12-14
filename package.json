@@ -1,0 +1,39 @@
+{
+  "name": "imtex-digital-twin",
+  "productName": "AmiT Product Experience Zone",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Digital Twin Experience Center for the AceMicromatic Group / AmiT stand at IMTEX 2027 (WebGL rebuild). Simulated demo data only.",
+  "author": "AceMicromatic Group",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "kiosk": "npm run build && electron .",
+    "kiosk:windowed": "npm run build && electron . --windowed",
+    "dist:win": "npm run build && electron-builder --win && node scripts/sort-release.cjs",
+    "dist:mac": "npm run build && electron-builder --mac && node scripts/sort-release.cjs"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "build": {
+    "appId": "com.acemicromatic.amit.experiencezone",
+    "productName": "AmiT Product Experience Zone",
+    "directories": { "output": "release" },
+    "files": ["dist/**", "electron/**", "package.json"],
+    "asar": true,
+    "win": { "target": ["portable", "zip"], "icon": "build/icon.ico", "artifactName": "AmiT-Product-Experience-Zone-${version}-win.${ext}" },
+    "portable": { "artifactName": "AmiT-Product-Experience-Zone-${version}-portable.exe" },
+    "mac": { "target": [{ "target": "dmg", "arch": ["universal"] }, { "target": "zip", "arch": ["universal"] }], "icon": "build/icon-mac.png", "category": "public.app-category.business", "identity": null, "artifactName": "AmiT-Product-Experience-Zone-${version}-mac.${ext}" },
+    "dmg": { "title": "AmiT Product Experience Zone ${version}" }
+  }
+}

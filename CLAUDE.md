@@ -1,0 +1,4 @@
+- Run `npm run build` to type-check and bundle to `dist/`.
+- Keep the build free of CDNs, web fonts and external calls.
+- Build macOS zips on Windows with `scripts/make-mac-zip.cjs`, following the README usage.
+- Rebuild the app icons from the logo with `scripts/make-icon.ps1`.
