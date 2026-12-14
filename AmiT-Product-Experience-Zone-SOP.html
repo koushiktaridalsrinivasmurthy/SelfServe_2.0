@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AmiT Product Experience Zone – SOP &amp; Project Walkthrough</title>
+<meta name="claude:search" content="Standard operating procedure and project walkthrough for the AmiT Product Experience Zone kiosk app, an interactive 3D smart-factory showcase for IMTEX 2027. Explains which file to use, setup on Windows and Mac, stand PC setup, daily checklist, staff keys and troubleshooting, plus how the project was built. A long guide with a navy hero, numbered sections and a side table of contents.">
 <style>
   :root{
     --navy:#16245e; --navy2:#1b2a6b; --blue:#1e88e5; --sky:#eaf2fd; --sky2:#f5f9ff; --red:#b3262d; --yellow:#f4b400;
@@ -241,7 +242,7 @@
     <button class="on" data-page="sop"><svg class="i"><use href="#i-book"/></svg>SOP: Run on another PC</button>
     <button data-page="walk"><svg class="i"><use href="#i-route"/></svg>Project walkthrough</button>
   </div>
-  <button class="ghost" onclick="print()" title="Print or save as PDF"><svg class="i"><use href="#i-print"/></svg>Print</button>
+  <button class="ghost" id="bPrint" onclick="try{print()}catch(e){}" title="Print or save as PDF"><svg class="i"><use href="#i-print"/></svg>Print</button>
 </div></div>
 
 <div class="hero"><div class="in">
@@ -593,5 +594,6 @@
     const old = btn.lastChild.textContent; btn.lastChild.textContent = 'Copied'; setTimeout(() => btn.lastChild.textContent = old, 1500);
   }));
 </script>
+<script>{if(window.top!==window){const b=document.getElementById('bPrint');if(b)b.style.display='none'}}</script>
 </body>
 </html>
